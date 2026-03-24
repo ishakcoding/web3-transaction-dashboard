@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Web3 Dashboard</title>
+    <style>
+        body { font-family: sans-serif; background: #1a1a1a; color: white; padding: 20px; }
+        .card { background: #2d2d2d; padding: 15px; margin: 10px 0; border-radius: 8px; border-left: 5px solid #4caf50; }
+        .gagal { border-left-color: #f44336; }
+        .vip { background: #3e3e3e; border-left-color: #ffca28; }
+        h1 { color: #4caf50; }
+        input { border-radius: 4px; border: 1px solid #444; background: #333; color: white; margin-right: 5px; }
+    </style>
+</head>
+<body>
+    <h1>Dashboard Transaksi Blockchain</h1>
+
+    <div style="background: #2d2d2d; padding: 20px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #444;">
+        <h3 style="margin-top: 0;">Tambah Transaksi Baru</h3>
+        <input type="text" id="input-nama" placeholder="Nama User" style="padding: 8px;">
+        <input type="number" id="input-saldo" placeholder="Saldo" style="padding: 8px;">
+        <input type="number" id="input-belanja" placeholder="Jumlah Belanja" style="padding: 8px;">
+        <button id="btn-tambah" style="padding: 8px 15px; background: #ffca28; border: none; cursor: pointer; font-weight: bold; border-radius: 5px;">
+            + TAMBAH KE ANTRIAN
+        </button>
+    </div>
+
+    <button id="btn-proses" style="padding: 12px 25px; cursor: pointer; background: #4caf50; color: white; border: none; border-radius: 5px; font-weight: bold; width: 100%; font-size: 16px;">
+        PROSES SEMUA TRANSAKSI
+    </button>
+    <button id="btn-reset" style="margin-top: 10px; padding: 10px; cursor: pointer; background: #f44336; color: white; border: none; border-radius: 5px; font-weight: bold; width: 100%;">
+        HAPUS SEMUA DATA & RESET
+    </button>
+    <div id="container-transaksi">
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
